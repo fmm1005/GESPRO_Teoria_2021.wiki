@@ -9,4 +9,4 @@ Aquí ponemos un índice con enlaces a cada página mis panas
   - [2.2. El Manifiesto Ágil.](https://github.com/fmm1005/GESPRO_Teoria_2021/wiki/2.2.-El-Manifiesto-%C3%81gil.)
 - [3. Nuevo escenario y Gestión de proyectos ágil](https://github.com/fmm1005/GESPRO_Teoria_2021/wiki/3.-Nuevo-escenario-y-Gesti%C3%B3n-de-proyectos-%C3%A1gil)  
     - [3.1 Gestión de proyectos ágil vs Tradicional](https://github.com/fmm1005/GESPRO_Teoria_2021/wiki/Gesti%C3%B3n-de-Proyectos-%C3%81gil-vs-Tradicional)
-- [4. Trello](https://github.com/fmm1005/GESPRO_Teoria_2021/wiki/4. Trello)  
+- [4. Trello](https://github.com/fmm1005/GESPRO_Teoria_2021/wiki/4.-Trello)  
